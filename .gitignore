@@ -1,0 +1,18 @@
+.DS_Store
+*.swp
+*.tmp
+
+# Local device captures and firmware work products. This repo publishes helper
+# scripts and notes, not copied vendor firmware or private device configs.
+firmware/
+captures/
+*.bin
+*.bin.gz
+*.cpio
+*.squashfs
+*system.cfg
+device-*.cfg
+
+# Tooling caches
+__pycache__/
+.venv/
